@@ -1,0 +1,83 @@
+{
+  "item": {
+    "id": "com.keal.countdowndays",
+    "restype": "quick_app",
+    "name": "腕上倒数日",
+    "description": "腕上倒数日是一款在小米手环和 REDMI Watch 上使用的快应用，可以记录生日、考试、纪念日等日期新增事件时，点首页右上角加号\n\n输入标题时，在九宫格上按拼音对应的数字键，先选拼音，再选汉字\n标题输入完后点「完成」，选好目标日期，再点「保存」\n\n首页会显示每个事件还剩多少天、已经过去多少天，或提示「就是今天」\n点已保存的事件卡片，可以修改标题和日期，也可以删除这条事件。\n\n自动识别标题添加关于日期名字的图标 从不失高级感\n​",
+    "preview": [
+      "media/14587.png",
+      "media/14586.png",
+      "media/14588.png",
+      "media/14585.png",
+      "media/14584.png"
+    ],
+    "icon": "media/14578.png",
+    "cover": "media/14608.png",
+    "author": [
+      {
+        "name": "Keal",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "前往获取激活码",
+      "url": "https://kealnb.cc",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.1.3",
+      "file_name": "downloads/腕上倒数日-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmrw5xring": {
+      "version": "1.1.3",
+      "file_name": "downloads/腕上倒数日-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmrw6": {
+      "version": "1.1.3",
+      "file_name": "downloads/腕上倒数日-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb9p": {
+      "version": "1.1.3",
+      "file_name": "downloads/腕上倒数日-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb10p": {
+      "version": "1.1.3",
+      "file_name": "downloads/腕上倒数日-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb10": {
+      "version": "1.1.3",
+      "file_name": "downloads/腕上倒数日-胶囊屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb10nfc": {
+      "version": "1.1.3",
+      "file_name": "downloads/腕上倒数日-胶囊屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb11": {
+      "version": "1.1.3",
+      "file_name": "downloads/腕上倒数日-胶囊屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb11nfc": {
+      "version": "1.1.3",
+      "file_name": "downloads/腕上倒数日-胶囊屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb9": {
+      "version": "1.1.3",
+      "file_name": "downloads/腕上倒数日-胶囊屏款.rpk",
+      "versionCode": 7
+    }
+  },
+  "ext": {}
+}
